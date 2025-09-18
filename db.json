@@ -1,0 +1,28 @@
+{
+  "posts": [
+    {
+      "title": "aaaaaaaaa",
+      "image": "bbbbbbbbbbbbbbb",
+      "date": "18/9/2025",
+      "status": false,
+      "content": "hhh",
+      "id": 4
+    },
+    {
+      "title": "qqqqqqqqq",
+      "image": "wwwwwwwww",
+      "date": "18/9/2025",
+      "status": false,
+      "content": "eeeeeeeeee",
+      "id": 5
+    },
+    {
+      "title": "mmmmmmmm",
+      "image": "oooooo",
+      "date": "18/9/2025",
+      "status": false,
+      "content": "pppppppp",
+      "id": 6
+    }
+  ]
+}
